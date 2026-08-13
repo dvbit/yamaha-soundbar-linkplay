@@ -1,0 +1,13 @@
+{
+  "domain": "yamaha_soundbar_linkplay",
+  "name": "Yamaha Soundbar (LinkPlay)",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/dvbit/yamaha-soundbar-linkplay",
+  "issue_tracker": "https://github.com/dvbit/yamaha-soundbar-linkplay/issues",
+  "codeowners": ["@dvbit"],
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "zeroconf": ["_linkplay._tcp.local."]
+}

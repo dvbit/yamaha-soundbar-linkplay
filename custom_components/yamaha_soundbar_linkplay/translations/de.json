@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yamaha Soundbar verbinden",
+        "description": "Gib die IP-Adresse oder den Hostnamen deiner Yamaha LinkPlay Soundbar ein.",
+        "data": {
+          "host": "Host",
+          "name": "Name"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Yamaha Soundbar gefunden",
+        "description": "Möchtest du {name} einrichten?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Gerät fehlgeschlagen. Überprüfe die IP-Adresse und das Netzwerk."
+    },
+    "abort": {
+      "already_configured": "Dieses Gerät ist bereits konfiguriert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Quellen",
+        "description": "Passe die von dieser Soundbar bereitgestellten Eingangsquellen an, als kommagetrennte Schlüssel:Bezeichnung-Paare (z. B. optical:TV, bluetooth:Bluetooth).",
+        "data": {
+          "sources_text": "Quellen (Schlüssel:Bezeichnung-Paare)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "sound_program": {
+        "name": "Klangprogramm"
+      }
+    },
+    "switch": {
+      "surround": { "name": "3D-Surround" },
+      "clear_voice": { "name": "Klare Stimme" },
+      "bass_extension": { "name": "Bassverstärkung" },
+      "power_saving": { "name": "Energiesparmodus" }
+    },
+    "number": {
+      "subwoofer_volume": { "name": "Subwoofer-Lautstärke" }
+    }
+  },
+  "services": {
+    "sound_settings": {
+      "name": "Klangeinstellungen",
+      "description": "Legt eine oder mehrere Yamaha-Klangoptionen in einem einzigen Aufruf fest.",
+      "fields": {
+        "entity_id": {
+          "name": "Entitäts-ID",
+          "description": "Die media_player-Entität der zu konfigurierenden Soundbar."
+        },
+        "sound_program": {
+          "name": "Klangprogramm",
+          "description": "Klang-Preset auswählen."
+        },
+        "subwoofer_volume": {
+          "name": "Subwoofer-Lautstärke",
+          "description": "Lautstärke-Offset des Subwoofers."
+        },
+        "surround": {
+          "name": "3D-Surround",
+          "description": "3D-Surround aktivieren oder deaktivieren."
+        },
+        "clear_voice": {
+          "name": "Klare Stimme",
+          "description": "Klare Stimme aktivieren oder deaktivieren."
+        },
+        "bass_extension": {
+          "name": "Bassverstärkung",
+          "description": "Bassverstärkung aktivieren oder deaktivieren."
+        },
+        "power_saving": {
+          "name": "Energiesparmodus",
+          "description": "Energiesparmodus aktivieren oder deaktivieren."
+        }
+      }
+    }
+  }
+}

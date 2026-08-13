@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connecter la Yamaha Soundbar",
+        "description": "Entrez l'adresse IP ou le nom d'hôte de votre barre de son Yamaha LinkPlay.",
+        "data": {
+          "host": "Hôte",
+          "name": "Nom"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Yamaha Soundbar détectée",
+        "description": "Voulez-vous configurer {name} ?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de se connecter à l'appareil. Vérifiez l'adresse IP et le réseau."
+    },
+    "abort": {
+      "already_configured": "Cet appareil est déjà configuré."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sources",
+        "description": "Personnalisez les sources d'entrée exposées par cette barre de son, sous forme de paires clé:libellé séparées par des virgules (ex. optical:TV, bluetooth:Bluetooth).",
+        "data": {
+          "sources_text": "Sources (paires clé:libellé)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "sound_program": {
+        "name": "Programme Sonore"
+      }
+    },
+    "switch": {
+      "surround": { "name": "Surround 3D" },
+      "clear_voice": { "name": "Voix Claire" },
+      "bass_extension": { "name": "Extension des Basses" },
+      "power_saving": { "name": "Économie d'Énergie" }
+    },
+    "number": {
+      "subwoofer_volume": { "name": "Volume du Caisson de Basses" }
+    }
+  },
+  "services": {
+    "sound_settings": {
+      "name": "Paramètres audio",
+      "description": "Définit une ou plusieurs options audio Yamaha en un seul appel.",
+      "fields": {
+        "entity_id": {
+          "name": "ID d'entité",
+          "description": "L'entité media_player de la barre de son à configurer."
+        },
+        "sound_program": {
+          "name": "Programme sonore",
+          "description": "Sélectionnez le préréglage sonore."
+        },
+        "subwoofer_volume": {
+          "name": "Volume du caisson de basses",
+          "description": "Décalage du volume du caisson de basses."
+        },
+        "surround": {
+          "name": "Surround 3D",
+          "description": "Active ou désactive le surround 3D."
+        },
+        "clear_voice": {
+          "name": "Voix claire",
+          "description": "Active ou désactive la voix claire."
+        },
+        "bass_extension": {
+          "name": "Extension des basses",
+          "description": "Active ou désactive l'extension des basses."
+        },
+        "power_saving": {
+          "name": "Économie d'énergie",
+          "description": "Active ou désactive le mode économie d'énergie."
+        }
+      }
+    }
+  }
+}

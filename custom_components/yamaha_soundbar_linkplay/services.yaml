@@ -1,0 +1,61 @@
+sound_settings:
+  name: Sound settings
+  description: >-
+    Set one or more Yamaha sound options in a single call. Each field is
+    sent to the device individually and verified via readback.
+  fields:
+    entity_id:
+      name: Entity ID
+      description: The media_player entity of the soundbar to configure.
+      required: true
+      example: media_player.yamaha_soundbar
+      selector:
+        entity:
+          integration: yamaha_soundbar_linkplay
+          domain: media_player
+    sound_program:
+      name: Sound program
+      description: Select the sound preset.
+      required: false
+      selector:
+        select:
+          options:
+            - music
+            - sports
+            - "tv program"
+            - game
+            - movie
+            - stereo
+    subwoofer_volume:
+      name: Subwoofer volume
+      description: Subwoofer volume offset.
+      required: false
+      selector:
+        number:
+          min: -4
+          max: 4
+          step: 1
+    surround:
+      name: 3D surround
+      description: Enable or disable 3D surround.
+      required: false
+      selector:
+        boolean:
+    clear_voice:
+      name: Clear voice
+      description: Enable or disable clear voice.
+      required: false
+      selector:
+        boolean:
+    bass_extension:
+      name: Bass extension
+      description: Enable or disable bass extension.
+      required: false
+      selector:
+        boolean:
+    power_saving:
+      name: Power saving
+      description: Enable or disable power saving mode.
+      required: false
+      selector:
+        boolean:

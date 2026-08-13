@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectar Yamaha Soundbar",
+        "description": "Introduce la dirección IP o el nombre de host de tu barra de sonido Yamaha LinkPlay.",
+        "data": {
+          "host": "Host",
+          "name": "Nombre"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Yamaha Soundbar detectada",
+        "description": "¿Deseas configurar {name}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "No se pudo conectar con el dispositivo. Comprueba la dirección IP y la red."
+    },
+    "abort": {
+      "already_configured": "Este dispositivo ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Fuentes",
+        "description": "Personaliza las fuentes de entrada expuestas por esta barra de sonido, como pares clave:etiqueta separados por comas (ej. optical:TV, bluetooth:Bluetooth).",
+        "data": {
+          "sources_text": "Fuentes (pares clave:etiqueta)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "sound_program": {
+        "name": "Programa de Sonido"
+      }
+    },
+    "switch": {
+      "surround": { "name": "Sonido Envolvente 3D" },
+      "clear_voice": { "name": "Voz Clara" },
+      "bass_extension": { "name": "Extensión de Graves" },
+      "power_saving": { "name": "Ahorro de Energía" }
+    },
+    "number": {
+      "subwoofer_volume": { "name": "Volumen del Subwoofer" }
+    }
+  },
+  "services": {
+    "sound_settings": {
+      "name": "Ajustes de sonido",
+      "description": "Establece una o varias opciones de sonido Yamaha en una sola llamada.",
+      "fields": {
+        "entity_id": {
+          "name": "ID de entidad",
+          "description": "La entidad media_player de la barra de sonido a configurar."
+        },
+        "sound_program": {
+          "name": "Programa de sonido",
+          "description": "Selecciona el preset de sonido."
+        },
+        "subwoofer_volume": {
+          "name": "Volumen del subwoofer",
+          "description": "Ajuste del volumen del subwoofer."
+        },
+        "surround": {
+          "name": "Sonido envolvente 3D",
+          "description": "Activa o desactiva el sonido envolvente 3D."
+        },
+        "clear_voice": {
+          "name": "Voz clara",
+          "description": "Activa o desactiva la voz clara."
+        },
+        "bass_extension": {
+          "name": "Extensión de graves",
+          "description": "Activa o desactiva la extensión de graves."
+        },
+        "power_saving": {
+          "name": "Ahorro de energía",
+          "description": "Activa o desactiva el modo de ahorro de energía."
+        }
+      }
+    }
+  }
+}

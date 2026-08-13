@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Yamaha Soundbar",
+        "description": "Enter the IP address or hostname of your Yamaha LinkPlay soundbar.",
+        "data": {
+          "host": "Host",
+          "name": "Name"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Discovered Yamaha Soundbar",
+        "description": "Do you want to set up {name}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the device. Check the IP address and network."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sources",
+        "description": "Customize the input sources exposed by this soundbar, as comma-separated key:label pairs (e.g. optical:TV, bluetooth:Bluetooth).",
+        "data": {
+          "sources_text": "Sources (key:label pairs)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "sound_program": {
+        "name": "Sound Program"
+      }
+    },
+    "switch": {
+      "surround": { "name": "3D Surround" },
+      "clear_voice": { "name": "Clear Voice" },
+      "bass_extension": { "name": "Bass Extension" },
+      "power_saving": { "name": "Power Saving" }
+    },
+    "number": {
+      "subwoofer_volume": { "name": "Subwoofer Volume" }
+    }
+  },
+  "services": {
+    "sound_settings": {
+      "name": "Sound settings",
+      "description": "Set one or more Yamaha sound options in a single call.",
+      "fields": {
+        "entity_id": {
+          "name": "Entity ID",
+          "description": "The media_player entity of the soundbar to configure."
+        },
+        "sound_program": {
+          "name": "Sound program",
+          "description": "Select the sound preset."
+        },
+        "subwoofer_volume": {
+          "name": "Subwoofer volume",
+          "description": "Subwoofer volume offset."
+        },
+        "surround": {
+          "name": "3D surround",
+          "description": "Enable or disable 3D surround."
+        },
+        "clear_voice": {
+          "name": "Clear voice",
+          "description": "Enable or disable clear voice."
+        },
+        "bass_extension": {
+          "name": "Bass extension",
+          "description": "Enable or disable bass extension."
+        },
+        "power_saving": {
+          "name": "Power saving",
+          "description": "Enable or disable power saving mode."
+        }
+      }
+    }
+  }
+}

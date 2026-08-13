@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connetti Yamaha Soundbar",
+        "description": "Inserisci l'indirizzo IP o l'hostname della tua soundbar Yamaha LinkPlay.",
+        "data": {
+          "host": "Host",
+          "name": "Nome"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Yamaha Soundbar rilevata",
+        "description": "Vuoi configurare {name}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Connessione al dispositivo non riuscita. Controlla l'indirizzo IP e la rete."
+    },
+    "abort": {
+      "already_configured": "Questo dispositivo è già configurato."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sorgenti",
+        "description": "Personalizza le sorgenti di ingresso esposte da questa soundbar, come coppie chiave:etichetta separate da virgola (es. optical:TV, bluetooth:Bluetooth).",
+        "data": {
+          "sources_text": "Sorgenti (coppie chiave:etichetta)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "sound_program": {
+        "name": "Programma Audio"
+      }
+    },
+    "switch": {
+      "surround": { "name": "Surround 3D" },
+      "clear_voice": { "name": "Voce Chiara" },
+      "bass_extension": { "name": "Estensione Bassi" },
+      "power_saving": { "name": "Risparmio Energetico" }
+    },
+    "number": {
+      "subwoofer_volume": { "name": "Volume Subwoofer" }
+    }
+  },
+  "services": {
+    "sound_settings": {
+      "name": "Impostazioni audio",
+      "description": "Imposta una o più opzioni audio Yamaha in un'unica chiamata.",
+      "fields": {
+        "entity_id": {
+          "name": "ID entità",
+          "description": "L'entità media_player della soundbar da configurare."
+        },
+        "sound_program": {
+          "name": "Programma audio",
+          "description": "Seleziona il preset audio."
+        },
+        "subwoofer_volume": {
+          "name": "Volume subwoofer",
+          "description": "Offset del volume del subwoofer."
+        },
+        "surround": {
+          "name": "Surround 3D",
+          "description": "Abilita o disabilita il surround 3D."
+        },
+        "clear_voice": {
+          "name": "Voce chiara",
+          "description": "Abilita o disabilita la voce chiara."
+        },
+        "bass_extension": {
+          "name": "Estensione bassi",
+          "description": "Abilita o disabilita l'estensione dei bassi."
+        },
+        "power_saving": {
+          "name": "Risparmio energetico",
+          "description": "Abilita o disabilita la modalità di risparmio energetico."
+        }
+      }
+    }
+  }
+}
